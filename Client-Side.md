@@ -1,0 +1,3 @@
+# Client Side
+
+To have the Client Side load faster, at the beginning of the application the Images won't be uploaded but instead a text file with the information on all of the images will. Then the Client Side will only load the Images that will be used for the next round. Those images will be saved in the array list of the image series type (Anime, Cartoon, Games, etc.). If the 'Sprite' for an image is null then it'll load the image but if it's not null then the image has already been uploaded. This idea is based off of the basic Virtual and Physical memory architecture. 
